@@ -1,0 +1,24 @@
+name: flutter_todo
+description: A simple and clean to-do list application built using the Flutter framework. This project serves as a basic template for managing daily tasks and demonstrates core Flutter concepts like state management and persistent storage.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  provider: ^6.0.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
